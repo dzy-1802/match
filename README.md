@@ -1,3 +1,0 @@
-# match
-
-Competition skill submissions.
